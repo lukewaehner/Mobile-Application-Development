@@ -1,0 +1,82 @@
+# ======================================
+# Xcode
+# ======================================
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# ======================================
+# Swift / Swift Package Manager
+# ======================================
+.swiftpm/
+Packages/
+.package-cache/
+
+# ======================================
+# CocoaPods
+# ======================================
+Pods/
+Podfile.lock
+project.xcworkspace
+
+# ======================================
+# Carthage
+# ======================================
+Carthage/Build/
+
+# ======================================
+# Firebase / Google Services
+# ======================================
+# Do NOT commit sensitive config
+GoogleService-Info.plist
+GoogleService-Info*.plist
+GoogleService-Info*.json
+firebase_app_id_file.json
+
+# Crashlytics
+.crashlytics/
+.firebase/
+
+# ======================================
+# Environment / Keys / Secrets
+# ======================================
+.env
+*.key
+*.keystore
+*.p12
+*.pem
+
+# ======================================
+# Logging / Temporary Files
+# ======================================
+*.log
+*.swp
+*.lock
+*.tmp
+
+# ======================================
+# Fastlane
+# ======================================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# ======================================
+# SPM Artifacts
+# ======================================
+.build/
+
+# ======================================
+# CI / User Files
+# ======================================
+*.orig
+*.rej

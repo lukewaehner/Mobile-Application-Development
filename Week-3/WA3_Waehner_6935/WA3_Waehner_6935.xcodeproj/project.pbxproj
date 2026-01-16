@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3238CAAD2E89F11B00B26630 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3238CA8B2E89F11A00B26630 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3238CA922E89F11A00B26630;
+			remoteInfo = WA3_Waehner_6935;
+		};
+		3238CAB72E89F11B00B26630 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3238CA8B2E89F11A00B26630 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3238CA922E89F11A00B26630;
+			remoteInfo = WA3_Waehner_6935;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3238CA932E89F11A00B26630 /* WA3_Waehner_6935.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WA3_Waehner_6935.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3238CAAC2E89F11B00B26630 /* WA3_Waehner_6935Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WA3_Waehner_6935Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3238CAB62E89F11B00B26630 /* WA3_Waehner_6935UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WA3_Waehner_6935UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3238CABE2E89F11B00B26630 /* Exceptions for "WA3_Waehner_6935" folder in "WA3_Waehner_6935" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3238CA922E89F11A00B26630 /* WA3_Waehner_6935 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3238CA952E89F11A00B26630 /* WA3_Waehner_6935 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3238CABE2E89F11B00B26630 /* Exceptions for "WA3_Waehner_6935" folder in "WA3_Waehner_6935" target */,
+			);
+			path = WA3_Waehner_6935;
+			sourceTree = "<group>";
+		};
+		3238CAAF2E89F11B00B26630 /* WA3_Waehner_6935Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WA3_Waehner_6935Tests;
+			sourceTree = "<group>";
+		};
+		3238CAB92E89F11B00B26630 /* WA3_Waehner_6935UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WA3_Waehner_6935UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3238CA902E89F11A00B26630 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3238CAA92E89F11B00B26630 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3238CAB32E89F11B00B26630 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3238CA8A2E89F11A00B26630 = {
+			isa = PBXGroup;
+			children = (
+				3238CA952E89F11A00B26630 /* WA3_Waehner_6935 */,
+				3238CAAF2E89F11B00B26630 /* WA3_Waehner_6935Tests */,
+				3238CAB92E89F11B00B26630 /* WA3_Waehner_6935UITests */,
+				3238CA942E89F11A00B26630 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3238CA942E89F11A00B26630 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3238CA932E89F11A00B26630 /* WA3_Waehner_6935.app */,
+				3238CAAC2E89F11B00B26630 /* WA3_Waehner_6935Tests.xctest */,
+				3238CAB62E89F11B00B26630 /* WA3_Waehner_6935UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3238CA922E89F11A00B26630 /* WA3_Waehner_6935 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3238CABF2E89F11B00B26630 /* Build configuration list for PBXNativeTarget "WA3_Waehner_6935" */;
+			buildPhases = (
+				3238CA8F2E89F11A00B26630 /* Sources */,
+				3238CA902E89F11A00B26630 /* Frameworks */,
+				3238CA912E89F11A00B26630 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3238CA952E89F11A00B26630 /* WA3_Waehner_6935 */,
+			);
+			name = WA3_Waehner_6935;
+			packageProductDependencies = (
+			);
+			productName = WA3_Waehner_6935;
+			productReference = 3238CA932E89F11A00B26630 /* WA3_Waehner_6935.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3238CAAB2E89F11B00B26630 /* WA3_Waehner_6935Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3238CAC42E89F11B00B26630 /* Build configuration list for PBXNativeTarget "WA3_Waehner_6935Tests" */;
+			buildPhases = (
+				3238CAA82E89F11B00B26630 /* Sources */,
+				3238CAA92E89F11B00B26630 /* Frameworks */,
+				3238CAAA2E89F11B00B26630 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3238CAAE2E89F11B00B26630 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3238CAAF2E89F11B00B26630 /* WA3_Waehner_6935Tests */,
+			);
+			name = WA3_Waehner_6935Tests;
+			packageProductDependencies = (
+			);
+			productName = WA3_Waehner_6935Tests;
+			productReference = 3238CAAC2E89F11B00B26630 /* WA3_Waehner_6935Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3238CAB52E89F11B00B26630 /* WA3_Waehner_6935UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3238CAC72E89F11B00B26630 /* Build configuration list for PBXNativeTarget "WA3_Waehner_6935UITests" */;
+			buildPhases = (
+				3238CAB22E89F11B00B26630 /* Sources */,
+				3238CAB32E89F11B00B26630 /* Frameworks */,
+				3238CAB42E89F11B00B26630 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3238CAB82E89F11B00B26630 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3238CAB92E89F11B00B26630 /* WA3_Waehner_6935UITests */,
+			);
+			name = WA3_Waehner_6935UITests;
+			packageProductDependencies = (
+			);
+			productName = WA3_Waehner_6935UITests;
+			productReference = 3238CAB62E89F11B00B26630 /* WA3_Waehner_6935UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3238CA8B2E89F11A00B26630 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					3238CA922E89F11A00B26630 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					3238CAAB2E89F11B00B26630 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 3238CA922E89F11A00B26630;
+					};
+					3238CAB52E89F11B00B26630 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 3238CA922E89F11A00B26630;
+					};
+				};
+			};
+			buildConfigurationList = 3238CA8E2E89F11A00B26630 /* Build configuration list for PBXProject "WA3_Waehner_6935" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3238CA8A2E89F11A00B26630;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3238CA942E89F11A00B26630 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3238CA922E89F11A00B26630 /* WA3_Waehner_6935 */,
+				3238CAAB2E89F11B00B26630 /* WA3_Waehner_6935Tests */,
+				3238CAB52E89F11B00B26630 /* WA3_Waehner_6935UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3238CA912E89F11A00B26630 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3238CAAA2E89F11B00B26630 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3238CAB42E89F11B00B26630 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3238CA8F2E89F11A00B26630 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3238CAA82E89F11B00B26630 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3238CAB22E89F11B00B26630 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3238CAAE2E89F11B00B26630 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3238CA922E89F11A00B26630 /* WA3_Waehner_6935 */;
+			targetProxy = 3238CAAD2E89F11B00B26630 /* PBXContainerItemProxy */;
+		};
+		3238CAB82E89F11B00B26630 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3238CA922E89F11A00B26630 /* WA3_Waehner_6935 */;
+			targetProxy = 3238CAB72E89F11B00B26630 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3238CAC02E89F11B00B26630 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WA3_Waehner_6935/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Personal.WA3-Waehner-6935";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3238CAC12E89F11B00B26630 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WA3_Waehner_6935/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Personal.WA3-Waehner-6935";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3238CAC22E89F11B00B26630 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3238CAC32E89F11B00B26630 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3238CAC52E89F11B00B26630 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Personal.WA3-Waehner-6935Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WA3_Waehner_6935.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WA3_Waehner_6935";
+			};
+			name = Debug;
+		};
+		3238CAC62E89F11B00B26630 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Personal.WA3-Waehner-6935Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WA3_Waehner_6935.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WA3_Waehner_6935";
+			};
+			name = Release;
+		};
+		3238CAC82E89F11B00B26630 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Personal.WA3-Waehner-6935UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WA3_Waehner_6935;
+			};
+			name = Debug;
+		};
+		3238CAC92E89F11B00B26630 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BS4NZ4TB2W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Personal.WA3-Waehner-6935UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WA3_Waehner_6935;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3238CA8E2E89F11A00B26630 /* Build configuration list for PBXProject "WA3_Waehner_6935" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3238CAC22E89F11B00B26630 /* Debug */,
+				3238CAC32E89F11B00B26630 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3238CABF2E89F11B00B26630 /* Build configuration list for PBXNativeTarget "WA3_Waehner_6935" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3238CAC02E89F11B00B26630 /* Debug */,
+				3238CAC12E89F11B00B26630 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3238CAC42E89F11B00B26630 /* Build configuration list for PBXNativeTarget "WA3_Waehner_6935Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3238CAC52E89F11B00B26630 /* Debug */,
+				3238CAC62E89F11B00B26630 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3238CAC72E89F11B00B26630 /* Build configuration list for PBXNativeTarget "WA3_Waehner_6935UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3238CAC82E89F11B00B26630 /* Debug */,
+				3238CAC92E89F11B00B26630 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3238CA8B2E89F11A00B26630 /* Project object */;
+}

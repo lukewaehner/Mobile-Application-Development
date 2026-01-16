@@ -1,0 +1,42 @@
+# Xcode build products
+build/
+DerivedData/
+
+# User-specific files
+xcuserdata/
+*.xcuserstate
+
+# Project settings
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Archives and logs
+*.xcarchive
+*.log
+
+# macOS files
+.DS_Store
+*/.DS_Store
+*.swp
+
+# Optional: environment and secrets
+.env
